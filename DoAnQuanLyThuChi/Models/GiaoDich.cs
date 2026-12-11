@@ -16,5 +16,18 @@ namespace DoAnQuanLyThuChi.Models
         public int DanhMucId => CategoryId;
         public DateTime NgayTao => TransactionDate;
         public decimal SoTien => Amount;
+
+        public int MaDanhMuc
+        {
+            get => CategoryId;
+            set => CategoryId = value;
+        }
+
+        public DateTime Date
+        {
+            get => TransactionDate;
+            set => TransactionDate = value;
+        }
+
     }
 }
